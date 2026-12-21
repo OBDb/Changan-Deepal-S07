@@ -7,5 +7,5 @@ test_cases:
     S07_HVBAT_V: 381.6
   response: 7A90562F2280EE8
 - expected_values:
-    S07_HVBAT_V: 402
-  response: 7A90562F2280FB4
+    S07_HVBAT_V: 398.7
+  response: 7A90562F2280F93
