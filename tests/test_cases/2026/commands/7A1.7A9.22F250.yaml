@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S07_HVBAT_CELL_V_MAX: 3.986
   response: 7A90562F2500F92
+- expected_values:
+    S07_HVBAT_CELL_V_MAX: 4.196
+  response: 7A90562F2501064

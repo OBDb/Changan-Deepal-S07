@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     S07_HVBAT_T_MIN: 6
   response: 7A90462F2532E
+- expected_values:
+    S07_HVBAT_T_MIN: 7
+  response: 7A90462F2532F
+- expected_values:
+    S07_HVBAT_T_MIN: 8
+  response: 7A90462F25330
