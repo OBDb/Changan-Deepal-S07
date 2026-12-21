@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S07_HVBAT_T_MAX: 7
   response: 7A90462F2522F
+- expected_values:
+    S07_HVBAT_T_MAX: 9
+  response: 7A90462F25231

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S07_HVBAT_CELL_V_MIN: 3.968
   response: 7A90562F2510F80
+- expected_values:
+    S07_HVBAT_CELL_V_MIN: 4.179
+  response: 7A90562F2511053
