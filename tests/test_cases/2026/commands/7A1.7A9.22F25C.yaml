@@ -1,0 +1,11 @@
+command_id: 7A1.7A9.22F25C
+test_cases:
+- expected_values:
+    S07_CHG_STATUS: IDLE
+  response: 7A90462F25C00
+- expected_values:
+    S07_CHG_STATUS: CHARGING
+  response: 7A90462F25C01
+- expected_values:
+    S07_CHG_STATUS: STOPPED
+  response: 7A90462F25C03

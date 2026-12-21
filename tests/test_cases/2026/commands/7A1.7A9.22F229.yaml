@@ -1,0 +1,11 @@
+command_id: 7A1.7A9.22F229
+test_cases:
+- expected_values:
+    S07_HVBAT_CURRENT: -15.4
+  response: 7A90562F2292676
+- expected_values:
+    S07_HVBAT_CURRENT: -14.4
+  response: 7A90562F2292680
+- expected_values:
+    S07_HVBAT_CURRENT: 1.9
+  response: 7A90562F2292723

@@ -1,0 +1,8 @@
+command_id: 7A1.7A9.22F251
+test_cases:
+- expected_values:
+    S07_HVBAT_CELL_V_MIN: 3.943
+  response: 7A90562F2510F67
+- expected_values:
+    S07_HVBAT_CELL_V_MIN: 3.968
+  response: 7A90562F2510F80

@@ -1,0 +1,8 @@
+command_id: 7A1.7A9.22F250
+test_cases:
+- expected_values:
+    S07_HVBAT_CELL_V_MAX: 3.962
+  response: 7A90562F2500F7A
+- expected_values:
+    S07_HVBAT_CELL_V_MAX: 3.986
+  response: 7A90562F2500F92

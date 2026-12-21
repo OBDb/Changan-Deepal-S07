@@ -1,0 +1,8 @@
+command_id: 7A1.7A9.22F22F
+test_cases:
+- expected_values:
+    S07_HVBAT_SOC_DISP: 72.1
+  response: 7A90562F22F02D1
+- expected_values:
+    S07_HVBAT_SOC_DISP: 73.9
+  response: 7A90562F22F02E3
