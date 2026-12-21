@@ -10,5 +10,5 @@ test_cases:
     S07_HVBAT_CURRENT: -0.2
   response: 7A90562F229270E
 - expected_values:
-    S07_HVBAT_CURRENT: 55.4
-  response: 7A90562F229293A
+    S07_HVBAT_CURRENT: 87.4
+  response: 7A90562F2292A7A

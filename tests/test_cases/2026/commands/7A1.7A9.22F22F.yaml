@@ -4,8 +4,8 @@ test_cases:
     S07_HVBAT_SOC_DISP: 72.1
   response: 7A90562F22F02D1
 - expected_values:
-    S07_HVBAT_SOC_DISP: 97.2
-  response: 7A90562F22F03CC
+    S07_HVBAT_SOC_DISP: 96.8
+  response: 7A90562F22F03C8
 - expected_values:
     S07_HVBAT_SOC_DISP: 100
   response: 7A90562F22F03E8
