@@ -1,0 +1,8 @@
+command_id: 7A1.7A9.22F25B
+test_cases:
+- expected_values:
+    S07_CHG_REQ_CURRENT: 0
+  response: 7A90562F25B0000
+- expected_values:
+    S07_CHG_REQ_CURRENT: 17
+  response: 7A90562F25B00AA

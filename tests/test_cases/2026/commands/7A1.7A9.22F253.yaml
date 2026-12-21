@@ -1,0 +1,5 @@
+command_id: 7A1.7A9.22F253
+test_cases:
+- expected_values:
+    S07_HVBAT_T_MIN: 6
+  response: 7A90462F2532E
